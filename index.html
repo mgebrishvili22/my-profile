@@ -1,12 +1,176 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=sss, initial-scale=1.0">
-    <title>nebismieri rame</title>
-</head>
-<body>
-    <p>vso rame dawere</p>
-    
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giorgi Mgebrishvili — Full-Stack Developer</title>
+    <meta
+      name="description"
+      content="Full-stack developer from Tbilisi, Georgia. TypeScript, React, and AI-powered products."
+    />
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b0d12;
+        --panel: #12161f;
+        --border: #232a38;
+        --text: #e6e9ef;
+        --muted: #9aa4b6;
+        --accent: #6ea8fe;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background:
+          radial-gradient(60rem 30rem at 15% -10%, #1a2437 0%, transparent 60%),
+          var(--bg);
+        color: var(--text);
+        font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      main {
+        max-width: 46rem;
+        margin: 0 auto;
+        padding: 4.5rem 1.5rem 5rem;
+      }
+
+      h1 {
+        margin: 0 0 0.4rem;
+        font-size: clamp(1.9rem, 5vw, 2.6rem);
+        letter-spacing: -0.02em;
+      }
+
+      .role {
+        margin: 0 0 1.6rem;
+        color: var(--accent);
+        font-weight: 600;
+      }
+
+      p {
+        margin: 0 0 1.1rem;
+        color: var(--muted);
+      }
+
+      h2 {
+        margin: 3rem 0 1rem;
+        font-size: 0.8rem;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+
+      ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: grid;
+        gap: 0.7rem;
+      }
+
+      li a {
+        display: block;
+        padding: 1rem 1.15rem;
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 0.85rem;
+        color: var(--text);
+        text-decoration: none;
+        transition: border-color 0.18s ease, transform 0.18s ease;
+      }
+
+      li a:hover,
+      li a:focus-visible {
+        border-color: var(--accent);
+        transform: translateY(-1px);
+        outline: none;
+      }
+
+      li strong {
+        display: block;
+        font-size: 0.98rem;
+        margin-bottom: 0.15rem;
+      }
+
+      li span {
+        display: block;
+        font-size: 0.86rem;
+        color: var(--muted);
+      }
+
+      footer {
+        margin-top: 3.5rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid var(--border);
+        font-size: 0.88rem;
+        color: var(--muted);
+      }
+
+      footer a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Giorgi Mgebrishvili</h1>
+      <p class="role">Full-stack developer · Tbilisi, Georgia</p>
+      <p>
+        I build TypeScript and React products where AI is part of the product:
+        real-time pipelines, on-device computer vision, and full-stack platforms
+        with real users and real payments.
+      </p>
+
+      <h2>Selected work</h2>
+      <ul>
+        <li>
+          <a href="https://github.com/mgebrishvili22/browser-face-swap-studio">
+            <strong>Browser Face Swap Studio</strong>
+            <span>On-device face swap — MediaPipe + ONNX on WebGPU</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/mgebrishvili22/live-signal-copier">
+            <strong>Live Signal Copier</strong>
+            <span>OCR + speech → structured signals → Telegram</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/mgebrishvili22/montera-travel-platform">
+            <strong>Montera — Mountain Travel Platform</strong>
+            <span>Three-sided marketplace with Stripe and Firebase</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/mgebrishvili22/ai-english-tutor">
+            <strong>AI English Tutor</strong>
+            <span>Voice-first Gemini tutor with a structured curriculum</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/mgebrishvili22/network-graph-visualizer">
+            <strong>Network Graph Visualizer</strong>
+            <span>Interactive graph editor on React Flow</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/mgebrishvili22/clinic-booking-platform">
+            <strong>Aesthetic Clinic Booking Platform</strong>
+            <span>Bookings, admin dashboard, Postgres row-level security</span>
+          </a>
+        </li>
+      </ul>
+
+      <footer>
+        <a href="https://github.com/mgebrishvili22">github.com/mgebrishvili22</a>
+      </footer>
+    </main>
+  </body>
 </html>
