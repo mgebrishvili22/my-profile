@@ -2,10 +2,11 @@
 
 Portfolio site: **[mgebrishvili22.github.io/my-profile](https://mgebrishvili22.github.io/my-profile/)**
 
-Full-stack developer in Tbilisi, Georgia, building TypeScript and React products across browser computer vision, real-time information pipelines, and full-stack applications.
+Software engineer in Tbilisi, Georgia, focused on Rust and Ethereum systems, with TypeScript and React products across browser computer vision, real-time information pipelines, and full-stack applications.
 
 ## Featured work
 
+- [Rust Ethereum MEV Research Engine](https://github.com/mgebrishvili22/rust-ethereum-mev-engine) — Rust, Alloy, and REVM transaction research with Solidity/Foundry prototypes and relay telemetry.
 - [Browser Face Swap Studio](https://github.com/mgebrishvili22/browser-face-swap-studio) — on-device photo and video processing with MediaPipe and ONNX Runtime Web.
 - [Live Signal Copier](https://github.com/mgebrishvili22/live-signal-copier) — desktop capture, OCR and speech processing, structured signal validation, and delivery integrations.
 - [Montera Travel Platform](https://github.com/mgebrishvili22/montera-travel-platform) — multilingual travel marketplace with traveller, guide, and partner workflows.
@@ -13,7 +14,9 @@ Full-stack developer in Tbilisi, Georgia, building TypeScript and React products
 - [Network Graph Visualizer](https://github.com/mgebrishvili22/network-graph-visualizer) — interactive graph editor with layout, filtering, and JSON import/export.
 - [Aesthetic Clinic Booking Platform](https://github.com/mgebrishvili22/clinic-booking-platform) — booking flows and a role-protected admin dashboard using Supabase and PostgreSQL.
 
-The public project repositories include their own architecture notes, setup instructions, and environment variable templates. This site is a static page with no build step.
+The public project repositories include architecture notes, setup instructions, and configuration requirements. This site is a static page with no build step.
+
+Core stack: Rust · Solidity · Ethereum · Alloy · REVM · Foundry · TypeScript · React · Node.js
 
 ## Contact
 
