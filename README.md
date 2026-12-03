@@ -2,7 +2,7 @@
 
 A one-page overview of my work: **https://mgebrishvili22.github.io/my-profile/**
 
-I'm a full-stack developer from Tbilisi, Georgia. I build TypeScript and React products where AI is part of the product — real-time pipelines, on-device computer vision, and full-stack platforms with real users and real payments.
+I'm a full-stack developer from Tbilisi, Georgia. I build TypeScript and React products where AI is part of the product — real-time pipelines, on-device computer vision, and full-stack platforms with booking and payment workflows.
 
 ## Selected projects
 
